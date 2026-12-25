@@ -1,0 +1,7 @@
+{
+  "name": "vfy02-probe",
+  "private": true,
+  "scripts": {
+    "build": "node probe.mjs"
+  }
+}
